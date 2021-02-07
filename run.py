@@ -3,6 +3,7 @@
 Copyright (c) 2019 - present AppSeed.us
 """
 
+import utils.session
 from flask_migrate import Migrate
 from os import environ
 from sys import exit
